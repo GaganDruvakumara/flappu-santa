@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dnpm333ounb1q"]
 
 [ext_resource type="Script" uid="uid://qcbui58c6x2r" path="res://player.gd" id="1_0xm2m"]
-[ext_resource type="Texture2D" uid="uid://pmx7652k3trh" path="res://icon.svg" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://v5nqkicknywb" path="res://Screenshot 2023-03-19 082355.png" id="2_onrkg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_o1ao8"]
 size = Vector2(116, 112)
@@ -13,14 +13,13 @@ motion_mode = 1
 script = ExtResource("1_0xm2m")
 
 [node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=418702594]
-texture = ExtResource("1_ig7tw")
+texture = ExtResource("2_onrkg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=960997497]
 shape = SubResource("RectangleShape2D_o1ao8")
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1938447286]
 offset = Vector2(250, 0)
-limit_left = -10000048
-limit_top = -321
-limit_right = 9999952
-limit_bottom = 319
+limit_left = 0
+limit_top = 0
+limit_right = 180
