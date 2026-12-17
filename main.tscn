@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://crcl736pcmcja"]
+
+[node name="Node2D" type="Node2D" unique_id=104319152]
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=947166870]
+
+[node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=418702594]
