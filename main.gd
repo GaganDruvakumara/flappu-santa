@@ -21,7 +21,6 @@ var can_restart = false #NEW
 
 func _ready() -> void: #NEW
 	player.died.connect(_on_player_died)
-	print("hi")
 	#whenever the player emits "died", run the function at the bottom of this script
 
 func _process(delta: float) -> void:

@@ -1,9 +1,11 @@
 extends Node2D
 
 signal scored
-#this one tells the main scene "santa made it through the gap!"
+
+func _ready() -> void:
+	if not $ScoreZone.body_entered.is_connected(_on_score_zone_body_entered):
+		$ScoreZone.body_entered.connect(_on_score_zone_body_entered)
 
 func _on_score_zone_body_entered(body: Node2D) -> void:
-	print("WDHUIUAWHDIUAW")
 	if body is CharacterBody2D:
 		scored.emit()
