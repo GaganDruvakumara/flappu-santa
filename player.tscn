@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://dnpm333ounb1q"]
 
 [ext_resource type="Script" uid="uid://qcbui58c6x2r" path="res://player.gd" id="1_0xm2m"]
-[ext_resource type="Texture2D" uid="uid://v5nqkicknywb" path="res://Screenshot 2023-03-19 082355.png" id="2_onrkg"]
+[ext_resource type="Texture2D" uid="uid://cru4kdg85l8l8" path="res://chikin.png" id="2_onrkg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_o1ao8"]
-size = Vector2(116, 112)
+size = Vector2(34, 42)
 
 [node name="Node2D" type="Node2D" unique_id=104319152]
 
@@ -17,6 +17,7 @@ script = ExtResource("1_0xm2m")
 texture = ExtResource("2_onrkg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=960997497]
+position = Vector2(-1, -2)
 shape = SubResource("RectangleShape2D_o1ao8")
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1938447286]
