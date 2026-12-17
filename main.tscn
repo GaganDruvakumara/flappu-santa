@@ -1,7 +1,13 @@
-[gd_scene format=3 uid="uid://crcl736pcmcja"]
+[gd_scene format=3 uid="uid://co45qqmlvudjo"]
 
-[node name="Node2D" type="Node2D" unique_id=104319152]
+[ext_resource type="PackedScene" uid="uid://dnpm333ounb1q" path="res://player.tscn" id="1_ig7tw"]
 
-[node name="Player" type="CharacterBody2D" parent="." unique_id=947166870]
+[sub_resource type="TileSet" id="TileSet_o1ao8"]
+tile_size = Vector2i(64, 64)
 
-[node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=418702594]
+[node name="Node" type="Node" unique_id=651997664]
+
+[node name="Node2D" parent="." unique_id=104319152 instance=ExtResource("1_ig7tw")]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1313649890]
+tile_set = SubResource("TileSet_o1ao8")
