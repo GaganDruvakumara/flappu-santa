@@ -1,2 +1,2 @@
 # flappu-santa
-It's Flappy Santa
+It's Flappy Bird with a Minecraft theme + a chicken
